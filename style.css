@@ -1,0 +1,132 @@
+/* Global styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  background-color: #dfe5ec; /* muted slate */
+  color: #24303f;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #e4e9f0 !important;
+  border-bottom: 1px solid #c8d0da;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: #24303f !important;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #4657d8 !important;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(
+      rgba(150, 168, 189, 0.85),
+      rgba(212, 219, 228, 0.95)
+    ),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h1 {
+  font-weight: 700;
+  color: #1c2633;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: auto;
+  color: #364457;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #4657d8; /* muted indigo */
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #3b4cca;
+}
+
+/* Section headings */
+section h2 {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #1c2633;
+}
+
+section h2::after {
+  content: "";
+  width: 50px;
+  height: 3px;
+  background: #4657d8;
+  display: block;
+  margin: 8px auto 0;
+}
+
+/* ============================= */
+/* Section backgrounds */
+/* ============================= */
+#services,
+#about,
+#contact {
+  background-color: #e6ebf2; /* solid but not white */
+}
+
+/* Cards */
+.card {
+  border: 1px solid #c8d0da;
+  border-radius: 16px;
+  background-color: #f0f3f7; /* light surface */
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.card:hover {
+  background-color: #4657d8;
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(70, 87, 216, 0.3);
+}
+
+/* Card text */
+.card h4 {
+  color: #1c2633;
+}
+
+.card p {
+  color: #364457;
+}
+
+/* Hover text color */
+.card:hover h4,
+.card:hover p {
+  color: #ffffff;
+}
+
+/* Contact button */
+.btn-secondary {
+  background-color: #24303f;
+  border: none;
+  color: #ffffff;
+}
+
+.btn-secondary:hover {
+  background-color: #1c2633;
+}
+
+/* Footer */
+footer {
+  background-color: #e4e9f0;
+  border-top: 1px solid #c8d0da;
+  color: #5b6777;
+}
