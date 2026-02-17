@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Development | Ace</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+        .navbar { background-color: #1a1a1a; }
+        .hero-img { max-height: 400px; object-fit: cover; width: 100%; border-radius: 12px; }
+        
+        /* Hover Effects for Cards */
+        .feature-card {
+            border: 1px solid #e0e0e0;
+            transition: all 0.3s ease-in-out;
+            border-radius: 10px;
+            cursor: default;
+        }
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: #0d6efd;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .cta-section { background: linear-gradient(45deg, #0d6efd, #004fb0); }
+        footer { background: #f8f9fa; border-top: 1px solid #dee2e6; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Ace</a>
+        </div>
+    </nav>
+
+    <section class="py-5" style="margin-top:80px;">
+        <div class="container text-center">
+            <h1 class="fw-bold mb-3">Software Development</h1>
+            <p class="text-muted mb-4">Engineered for performance. Built for scale.</p>
+
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" 
+                 class="img-fluid shadow mb-5 hero-img" alt="Coding on a laptop">
+
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8">
+                    <p class="lead">We create custom software solutions that solve complex business challenges. Our team specializes in building robust tools that streamline operations and drive growth.</p>
+                </div>
+            </div>
+
+            <div class="row g-4 mb-5 text-start">
+                <div class="col-md-4">
+                    <div class="p-4 h-100 feature-card bg-white">
+                        <div class="mb-3 text-primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-cpu" viewBox="0 0 16 16">
+                                <path d="M5 0a.5.5 0 0 1 .5.5V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 .5 0v1.5h1.5a.5.5 0 0 1 .5.5V4h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1.5a.5.5 0 0 1-.5.5H12v1h1.5a.5.5 0 0 1 0 1H12v1h1.5a.5.5 0 0 1 0 1H12v1h1.5a.5.5 0 0 1 0 1H12v1.5a.5.5 0 0 1-.5.5H10v1.5a.5.5 0 0 1-1 0V14H8v1.5a.5.5 0 0 1-1 0V14H6v1.5a.5.5 0 0 1-1 0V14H4v1.5a.5.5 0 0 1-.5-.5V14H2v-1.5a.5.5 0 0 1-.5-.5H0v-1h1.5a.5.5 0 0 1 0-1H0v-1h1.5a.5.5 0 0 1 0-1H0v-1h1.5a.5.5 0 0 1 0-1H0V4.5a.5.5 0 0 1 .5-.5H2V2.5a.5.5 0 0 1 .5-.5H4V.5A.5.5 0 0 1 4.5 0zM4.5 3A1.5 1.5 0 0 0 3 4.5v7A1.5 1.5 0 0 0 4.5 13h7a1.5 1.5 0 0 0 1.5-1.5v-7A1.5 1.5 0 0 0 11.5 3z"/>
+                            </svg>
+                        </div>
+                        <h5 class="fw-bold">Custom ERP/CRM</h5>
+                        <p class="small text-muted">Tailor-made management systems that fit your specific workflow perfectly.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 h-100 feature-card bg-white">
+                        <div class="mb-3 text-primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-cloud-check" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M10.354 6.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708 0z"/>
+                                <path d="M4.406 3.342A5.53 5.53 0 0 1 8 2c2.69 0 4.923 2 5.166 4.579C14.758 6.804 16 8.137 16 9.773 16 11.569 14.502 13 12.687 13H3.781C1.708 13 0 11.366 0 9.318c0-1.763 1.266-3.223 2.942-3.593.143-.863.698-1.723 1.464-2.383zm.653.757c-.757.653-1.153 1.44-1.153 2.056v.448l-.445.049C2.064 6.805 1 7.952 1 9.318 1 10.785 2.23 12 3.781 12h8.906C13.98 12 15 10.988 15 9.773c0-1.216-1.02-2.228-2.313-2.228h-.5v-.5C12.188 4.825 10.328 3 8 3a4.53 4.53 0 0 0-2.941 1.1z"/>
+                            </svg>
+                        </div>
+                        <h5 class="fw-bold">Cloud Solutions</h5>
+                        <p class="small text-muted">Migrate and scale your business with secure cloud-native architecture.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 h-100 feature-card bg-white">
+                        <div class="mb-3 text-primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-shield-lock" viewBox="0 0 16 16">
+                                <path d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2zm3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2zM5 8h6a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/>
+                            </svg>
+                        </div>
+                        <h5 class="fw-bold">Legacy Modernization</h5>
+                        <p class="small text-muted">Update your old software to modern standards without losing your data.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section text-white p-5 rounded-4 shadow mb-5">
+                <h2 class="fw-bold">Complex Problem?</h2>
+                <p class="opacity-75">We specialize in building the unbuildable.</p>
+                <a href="mailto:dev@ace.com" class="btn btn-light btn-lg mt-3 px-5 fw-bold">Free Consultation</a>
+            </div>
+
+            <a href="index.html" class="btn btn-outline-dark px-4">← Back to Services</a>
+        </div>
+    </section>
+
+    <footer class="text-center py-4">
+        <div class="container">
+            <p class="mb-0 text-muted small">© 2026 Ace Technology. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
